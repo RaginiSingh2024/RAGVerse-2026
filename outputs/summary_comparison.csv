@@ -1,0 +1,4 @@
+Retriever_Key,Retriever,Hit_Rate@1_Pct,Hit_Rate@3_Pct,Hit_Rate@5_Pct,Mean_Precision@3,Mean_Precision@3_Pct,Mean_Recall@3,Mean_Recall@3_Pct,Mean_Precision@5,Mean_Precision@5_Pct,Mean_Recall@5,Mean_Recall@5_Pct,MRR
+R1_Dense,R1 Dense,40.0,80.0,80.0,0.2667,26.67,0.5667,56.67,0.2,20.0,0.6667,66.67,0.5667
+R2_BM25,R2 BM25,80.0,80.0,100.0,0.4667,46.67,0.7333,73.33,0.32,32.0,0.9333,93.33,0.85
+R3_Hybrid,R3 Hybrid,100.0,100.0,100.0,0.5333,53.33,0.9333,93.33,0.36,36.0,1.0,100.0,1.0

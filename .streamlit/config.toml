@@ -1,0 +1,23 @@
+[theme]
+base = "light"
+primaryColor = "#2B5B84"
+backgroundColor = "#F7F5F0"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#12212E"
+font = "sans serif"
+
+# Sidebar is dark navy, so Streamlit must render its widgets with white text.
+# This is the root fix for invisible navigation labels: the sidebar theme is
+# declared here instead of fighting the component CSS from custom selectors.
+[theme.sidebar]
+backgroundColor = "#10222F"
+secondaryBackgroundColor = "#16303F"
+textColor = "#FFFFFF"
+primaryColor = "#D9A85C"
+
+[server]
+headless = true
+runOnSave = true
+
+[browser]
+gatherUsageStats = false
